@@ -1,4 +1,4 @@
-We need to do these by the end of the semester:
+Things required for the game to be functional:
 - Have character models
 - Have a map
 - Have a working flying mechanic
