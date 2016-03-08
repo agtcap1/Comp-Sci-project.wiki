@@ -1,3 +1,5 @@
+[Back](https://github.com/agtcap1/Comp-Sci-project/wiki/Home/)  
+  
 Things required for the game to be functional:
 - Have character models
 - Have a map
@@ -12,6 +14,3 @@ Things we can add if we have extra time:
 - GUI
 - Title screen
 - Character Customization
-
-  
-[Back](https://github.com/agtcap1/Comp-Sci-project/wiki/Home/)  
