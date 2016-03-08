@@ -1,1 +1,1 @@
-You can contact us by email at mailto:hornedCapybara@gmail.com
+You can contact us at hornedCapybara@gmail.com
