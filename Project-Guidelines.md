@@ -14,3 +14,5 @@ Things we can add if we have extra time:
 - GUI
 - Title screen
 - Character Customization
+- Cloth on the towers
+- Audience in the towers and on the wall
