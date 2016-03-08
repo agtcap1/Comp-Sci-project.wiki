@@ -3,5 +3,7 @@ Gawain and I, KC, are working on building a functional Quidditch game with in Un
 ***
 [Rules of the Quidditch](https://github.com/agtcap1/Comp-Sci-project/wiki/Rules)  
   
+[Project Guidelines](https://github.com/agtcap1/Comp-Sci-project/wiki/Project-Guidelines)  
+  
 [Screenshots](https://github.com/agtcap1/Comp-Sci-project/wiki/Screenshots)  
   
