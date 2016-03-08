@@ -5,5 +5,7 @@ Gawain and I, KC, are working on building a functional Quidditch game with in Un
   
 [Project Guidelines](https://github.com/agtcap1/Comp-Sci-project/wiki/Project-Guidelines)  
   
+[Mockup](https://github.com/agtcap1/Comp-Sci-project/wiki/Mockup)  
+  
 [Screenshots](https://github.com/agtcap1/Comp-Sci-project/wiki/Screenshots)  
   
