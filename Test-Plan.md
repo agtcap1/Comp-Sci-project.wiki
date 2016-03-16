@@ -1,23 +1,26 @@
 [Back](https://github.com/agtcap1/Comp-Sci-project/wiki/)  
 
 
-Test Plan
+#Test Plan
 
-Player moves:
+**Player moves:**  
+
 	Expected outcome:
 		Player flies forwards, turns, and flies backwards.
 
 	Actaul outcome: 
 		Player flies forwards, turns, and flies backwards.
 
-Pick up object:
+**Pick up object:**  
+
 	Expected outcome:
 		Player picks up object when object is right clicked.
 	
 	Actual outcome:
 		A red line appears, when an object is right clicked, connecting the player to the object.
 
-Balls Fly:
+**Balls Fly:**  
+
 	Expected outcome:
 		Balls hover.
 	
